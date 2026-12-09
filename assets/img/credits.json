@@ -1,0 +1,141 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f37337001-960.webp",
+   "files": [
+    "photo-f37337001-500.webp",
+    "photo-f37337001-960.webp",
+    "photo-f37337001-780x975.webp"
+   ],
+   "id": "f37337001",
+   "alt": "Network cables in server room",
+   "by": "ProjectManhattan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Network_cables_in_server_room.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f26575836.webp",
+   "files": [
+    "photo-f26575836-500.webp",
+    "photo-f26575836-960.webp",
+    "photo-f26575836.webp"
+   ],
+   "id": "f26575836",
+   "alt": "BalticServers data center",
+   "by": "BalticServers.com",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f110874437.webp",
+   "files": [
+    "photo-f110874437-500.webp",
+    "photo-f110874437-960.webp",
+    "photo-f110874437.webp"
+   ],
+   "id": "f110874437",
+   "alt": "Virginia Tech - data center",
+   "by": "Christopher Bowns",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f7035091.webp",
+   "files": [
+    "photo-f7035091-500.webp",
+    "photo-f7035091-960.webp",
+    "photo-f7035091.webp"
+   ],
+   "id": "f7035091",
+   "alt": "TOC-01",
+   "by": "Mastman49631 at English Wikipedia",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TOC-01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f195284636.webp",
+   "files": [
+    "photo-f195284636-500.webp",
+    "photo-f195284636-960.webp",
+    "photo-f195284636.webp"
+   ],
+   "id": "f195284636",
+   "alt": "Watching Over the Deep Space Network Before Artemis II Signal Acquisition",
+   "by": "NASA/JPL-Caltech",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Watching_Over_the_Deep_Space_Network_Before_Artemis_II_Signal_Acquisition.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f121632113.webp",
+   "files": [
+    "photo-f121632113-500.webp",
+    "photo-f121632113-960.webp",
+    "photo-f121632113.webp"
+   ],
+   "id": "f121632113",
+   "alt": "Meinohama Electrical Substation of Fukuoka City Transportation Bureau 20220804",
+   "by": "Hirho",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meinohama_Electrical_Substation_of_Fukuoka_City_Transportation_Bureau_20220804.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f119821145.webp",
+   "files": [
+    "photo-f119821145-500.webp",
+    "photo-f119821145-960.webp",
+    "photo-f119821145-1280.webp",
+    "photo-f119821145.webp",
+    "photo-f119821145-780x975.webp"
+   ],
+   "id": "f119821145",
+   "alt": "CAMPUS - Military Data Center (52106762896)",
+   "by": "Kecko from Eastern Switzerland",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f142367424-960.webp",
+   "files": [
+    "photo-f142367424-500.webp",
+    "photo-f142367424-960.webp"
+   ],
+   "id": "f142367424",
+   "alt": "Fiber optic cable installation (rubin-20170124-101126)",
+   "by": "Rubin Observatory/ NSF /AURA",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fiber_optic_cable_installation_(rubin-20170124-101126).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f126874048.webp",
+   "files": [
+    "photo-f126874048-500.webp",
+    "photo-f126874048-960.webp",
+    "photo-f126874048.webp"
+   ],
+   "id": "f126874048",
+   "alt": "Optic fiber cables 01",
+   "by": "SwarmCheng",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Optic_fiber_cables_01.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
